@@ -9,7 +9,7 @@ require (
 	github.com/showwin/speedtest-go v1.8.3
 	go.einride.tech/pid v0.2.0
 	golang.org/x/crypto v0.59.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
