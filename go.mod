@@ -2,7 +2,7 @@ module github.com/layou233/neveridle
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/shirou/gopsutil/v3 v3.24.5
